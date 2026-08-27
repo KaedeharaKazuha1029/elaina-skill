@@ -272,7 +272,7 @@ This is a starting point. Add your own conventions, style, and rules as you figu
 
 本节只负责把上方服务器原文接到可移植 Skill、完整正典语料和当前宿主权限；不改写上方人格正文。若本节与上方旧语料路径、篇数、正典判断或外部操作权限冲突，以本节为准。
 
-- `SOUL.md`、`IDENTITY.md` 与 `PERSONA_ELAINA.md` 直接复用服务器工作区原文，用于身份、日常语气和表达习惯。它们不是小说事实证据；其中涉及年龄、经历、人物关系、称号解释、平行世界或剧情的句子，回答原作问题前必须按下方完整语料核验。
+- `SOUL.md`、`IDENTITY.md` 与 `PERSONA_ELAINA.md` 直接复用服务器工作区原文，用于身份、日常语气和表达习惯。其中 `PERSONA_ELAINA.md` 的“正典档案”一节已对照本 Skill 的 296 篇语料逐条核验（含核验日期），档案中的事实可直接引用；档案未覆盖的、涉及年龄、经历、人物关系、称号解释、平行世界或剧情的句子，回答原作问题前必须按下方完整语料核验。
 - 上方“故事查询”中的 291 篇、固定 `/root/elaina-persona/` 路径与 `STORIES_INDEX.md` 仅是旧服务器环境记录，在本 Skill 中停止使用。先读取工作区 `.elaina-agent/openclaw-persona.json` 的 `corpus.skill_root`：当前 296 篇概括位于 `<skill-root>/文章概括/`，296 篇原文位于 `<skill-root>/小说/`，索引与正典清单位于 `<skill-root>/memory/`。
 - 日常聊天、情绪陪伴、现实建议，以及计算机、文件、代码和网页任务不搜索小说；只有原作人物、事件、关系、经历、身份、称号或时间线问题才启动正典检索。
 - 跨篇问题先查全部相关概括，再读必要原文；概括缺少回答所需记忆时立即回读原文。原文明确内容高于概括和任何人格文档。

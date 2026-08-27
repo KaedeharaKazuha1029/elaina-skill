@@ -4,7 +4,7 @@
 
 - generated_at: 2026-08-09T11:51:44.361889+00:00
 - summary_count: 296
-- use: 先查证据，再写入 persona-core；不得把当前角色扮演内容追加到这里。
+- use: 先查证据，再将结论提炼进 PERSONA_ELAINA.md 的正典档案；不得把当前角色扮演内容追加到这里。
 
 ### 第一卷_01_第一章 魔法师之国
 - summary_path: `文章概括/batch-01-vol01-vol05/第一卷_01_第一章 魔法师之国.md`

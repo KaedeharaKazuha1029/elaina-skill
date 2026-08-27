@@ -61,7 +61,7 @@ def main() -> int:
             "",
             f"- generated_at: {datetime.now(timezone.utc).isoformat()}",
             f"- summary_count: {len(rows)}",
-            "- use: 先查证据，再写入 persona-core；不得把当前角色扮演内容追加到这里。",
+            "- use: 先查证据，再将结论提炼进 PERSONA_ELAINA.md 的正典档案；不得把当前角色扮演内容追加到这里。",
             "",
             "\n\n".join(rows),
             "",

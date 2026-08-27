@@ -19,6 +19,8 @@ elaina-agent/
 ├── SKILL.md                      # Skill 主文档（身份与行为协议、OpenClaw 注入规则）
 ├── agents/openai.yaml            # 接口显示名与唤起策略
 ├── assets/openclaw-workspace/    # OpenClaw 工作区模板（AGENTS/SOUL/IDENTITY/PERSONA/RUNTIME_GUARD）
+│                                 #   PERSONA_ELAINA.md 的"正典档案"节已对照 296 篇语料逐条核验，可直接引用
+├── evals/                        # 初始评测集（elaina-eval.jsonl，30 条）
 ├── memory/                       # 记忆与检索索引
 │   ├── index.sqlite3             # SQLite FTS 索引（概括 + 原文分块，约 27MB）
 │   ├── canon-manifest.json       # 语料→概括映射清单（含 sha256 校验）
